@@ -29,7 +29,8 @@
 
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
-<pre><code>    perl ffinder.pl [-dir=dname] [-s] [-r] [-nofm] [-nopause]</code></pre>
+<pre><code>    perl ffinder.pl [-dir=dname] [-report=fname] [-s] [-r]
+                    [-nofm] [-nopause]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
@@ -39,6 +40,9 @@
 
 <pre><code>    -dir=dname (default: current working directory)
         The directory of interest.
+
+    -report=fname (short form: -rpt, default: -dir appended by &#39;_size.txt&#39;)
+        The name of directory size reporting file.
 
     -s
         Obtain the size of the directory of interest.
